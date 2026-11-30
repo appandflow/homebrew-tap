@@ -1,6 +1,6 @@
 cask "stim" do
-  version "0.4.0"
-  sha256 "df799f90c48d6b4be3bda28d1ca3383490f534c14f26f7f0a535932685fd211f"
+  version "0.5.0"
+  sha256 "28ee4319041f3f02f0fb4aa270a30f1c8091b7229ddf728faa7de0e996773c30"
 
   url "https://github.com/appandflow/stim/releases/download/desktop-v#{version}/Stim-#{version}.dmg"
   name "Stim"
